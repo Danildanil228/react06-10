@@ -1,0 +1,60 @@
+import { useState, useEffect } from 'react'
+import reactLogo from './assets/react.svg'
+import viteLogo from '/vite.svg'
+import './App.css'
+import axios from 'axios'
+import Slider from 'react-slick';
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+import Header from './Components/Header/Header';
+
+function App() {
+
+  const [data, setData] = useState([]);
+  const [teamData, setTeamData] = useState([]);
+
+  const fetchItems = async () => {
+    try {
+      const response = await axios.get("http://localhost:3000/price");
+      setData(response.data);
+    } catch (error) {
+      console.error("Error fetching data", error);
+    }
+  };
+  const fetchTeam = async () => {
+    try {
+      const response = await axios.get("http://localhost:3000/teamperson");
+      setTeamData(response.data);
+    } catch (error) {
+      console.error("Error fetching team data", error);
+    }
+  };
+
+  useEffect(() => {
+    fetchItems();
+    fetchTeam();
+  }, []);
+
+  const item1 = data.find(item => item.priceId === 1);
+  
+
+  
+
+  return (
+    <>
+      <body>
+        <header>
+          <Header/>
+        </header>
+        <main>
+
+        </main>
+        <footer>
+
+        </footer>
+      </body>
+    </>
+  )
+}
+
+export default App
