@@ -7,6 +7,11 @@ import Slider from 'react-slick';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Header from './Components/Header/Header';
+import MainNumbers from './Components/Main/MainNumbers'
+import MainGet from './Components/Main/MainGet'
+import MainWatch from './Components/Main/MainWatch'
+import MainNoNeed from './Components/Main/MainNoNeed'
+import MainPrice from './Components/Main/MainPrice'
 
 function App() {
 
@@ -46,8 +51,13 @@ function App() {
         <header>
           <Header/>
         </header>
+        
         <main>
-
+          <MainNumbers/>
+          <MainGet/>
+          <MainWatch/>
+          <MainNoNeed/>
+          <MainPrice/>
         </main>
         <footer>
 

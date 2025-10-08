@@ -1,0 +1,29 @@
+.main-noneed-logo{
+    display: flex;
+    font-size: 45px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 50px 0;
+}
+.main-noneed{
+    justify-content: space-between;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+.main-noneed-text{
+    width: 470px;
+}
+.main-noneed-content{
+    display: flex;
+    justify-content: space-between;
+}
+.main-easy{
+    font-size: 35px;
+}
+.main-noneed-lorem{
+    margin-top: 50px;
+    width: 700px;
+}
+.main-noneed .nav-link{
+    margin-top: 50px;
+}
