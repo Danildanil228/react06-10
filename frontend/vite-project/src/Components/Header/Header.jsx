@@ -3,7 +3,7 @@ import './Header.css';
 
 function Header() {
   return (
-    <section>
+    <section className='nav-bg'>
       <div className='nav-bar'>
         <div className='nav-logo'>
           <img src="./swipe-bottom.svg" alt=""/>
@@ -22,24 +22,29 @@ function Header() {
           <button className='nav-but'>Buy Now</button>
         </div>
       </div>
-      <div>
-        <div className='nav-text'>Accessible way to start your business</div>
-        <div className='nav-def'>Simple. Customizable. Stylish.</div>
-        <div><button className='nav-but-getdemo'>Get demo for free</button></div>
-        <div className='nav-links-img'>
-          <div className='nav-link'>
-            <div className='nav-red'/>
-            <a href="#">WATH FULL VIDEO</a>
-          </div>
-          <div className='nav-img'>
-            <a href=""><img src="./instagram.svg" alt="" /></a>
-            <a href=""><img src="./twitter.svg" alt="" /></a>
-            <a href=""><img src="./facebook.svg" alt="" /></a>
+      <div className='nav-content'>
+        <div className='zindex'>
+          <div className='nav-text'>Accessible way to start your business</div>
+          <div className='nav-def'>Simple. Customizable. Stylish.</div>
+          <div><button className='nav-but-getdemo'>Get demo for free</button></div>
+          <div className='nav-links-img'>
+            <div className='nav-link'>
+              <div className='nav-red'/>
+              <a href="#">WATH FULL VIDEO</a>
+            </div>
+            <div className='nav-img'>
+              <a href=""><img src="./instagram.svg" alt="" /></a>
+              <a href=""><img src="./twitter.svg" alt="" /></a>
+              <a href=""><img src="./facebook.svg" alt="" /></a>
+            </div>
           </div>
         </div>
       </div>
-      <div className='ww'>
-        fsdf
+      <div className='ww2'>
+        <img src="./swipe-bottom.svg" alt="" />
+        <img src="./webflow-bottom.svg" alt="" />
+        <img src="./swipe-bottom.svg" alt="" />
+        <img src="./webflow-bottom.svg" alt="" />
       </div>
     </section>
     

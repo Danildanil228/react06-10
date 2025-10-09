@@ -1,0 +1,50 @@
+.num-logo{
+    width: 450px;
+}
+.table{
+    display: flex;
+    gap: 150px;
+    border-top: solid 2px #E7E5FF;
+    align-items: center;
+    justify-content: space-between;
+}
+.numbers{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1280px;
+    border-bottom: 2px solid #E7E5FF;
+    padding-bottom: 20px;
+}
+.table-lorem{
+    width: 380px;
+}
+.table-text div{
+    padding: 20px 0 20px 0;
+}
+.table-logo{
+    font-size: 30px;
+}
+.section-num{
+    position: relative;
+    padding-bottom: 100px;
+}
+.section-num div{
+    z-index: 4;
+}
+.section-num::before {
+    content: '';
+    position: absolute;
+    top: 44%;
+    right: 47%;
+    left: calc(50% - 840px); /* привязка к правому краю контента */
+    transform: translateY(-58%);
+    width: 688px;
+    height: 842px;
+    background-image: url('./bg2.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: 2;
+    pointer-events: none;
+}

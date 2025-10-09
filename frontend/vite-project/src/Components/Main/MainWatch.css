@@ -1,0 +1,27 @@
+.main-watch{
+    display: flex;
+    margin: 0 auto;
+    width: 1280px;
+    justify-content: space-between;
+    padding: 100px 0 100px 0;
+}
+.main-watch div div{
+    margin: 50px 0;
+}
+.main-watch-text{
+    font-size: 44px;
+    width: 440px;
+}
+.main-watch-line{
+    width: 700px;
+    height: 2px;
+    background-color: #E7E5FF;
+}
+.main-watch-logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    margin: 0 auto;
+    width: 1280px;
+}

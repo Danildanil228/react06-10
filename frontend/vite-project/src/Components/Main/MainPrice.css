@@ -1,0 +1,123 @@
+.main-price{
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 1280px;
+    position: relative;
+    z-index: 20;
+}
+.main-price .main-noneed-text{
+    font-size: 70px;
+}
+.plan-content{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.plan-content img{
+    height: 10px;
+}
+.main-plan-basic{
+    margin-bottom: 45px;
+    font-size: 45px;
+}
+.main-plan{
+    padding: 45px 50px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+    border: 2px solid #FBFBFF;
+    box-shadow: 0 4px 20px rgba(193, 193, 193, 0.3);
+    position: relative;
+    z-index: 25;
+}
+.price-month{
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 500px;
+}
+.plan-opacity{
+    opacity: 0.3;
+}
+.price-month-div{
+    display: flex;
+    align-items: last baseline;
+}
+.month{
+    opacity: 0.3;
+}
+.price-int{
+    font-size: 80px;
+}
+.main-plans{
+    display: flex;
+    justify-content: space-between;
+    width: 1280px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 25;
+}
+.main-plan-pro{ 
+    align-items: flex-start;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 45px;
+}
+.main-plan-pro-logo{
+    font-size: 45px;
+}
+.main-plan-pro-value{
+    padding: 3px 25px;
+    background: #E7E5FF;
+}
+.main-plan-pro-table{
+    padding: 45px 50px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+    border: 2px solid #FBFBFF;
+    box-shadow: 0 4px 20px rgba(193, 193, 193, 0.3);
+    position: relative;
+    border: #6259EA 2px solid;
+    z-index: 25;
+}
+
+/* Стили для фоновых изображений */
+/* Альтернатива - изображения привязаны к контейнеру контента */
+.price-background-shapes {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1280px;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.price-shape-left {
+    position: absolute;
+    top: -3%;
+    left: -100px;
+    width: 423px;
+    height: 423px;
+    background-image: url('./bgcru.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.7;
+}
+
+.price-shape-right {
+    position: absolute;
+    top: 35%;
+    right: -90px;
+    width: 350px;
+    height: 350px;
+    transform: scaleX(-1);
+    background-image: url('./cru.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.7;
+}
