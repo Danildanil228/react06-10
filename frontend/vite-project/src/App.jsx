@@ -12,6 +12,7 @@ import MainGet from './Components/Main/MainGet'
 import MainWatch from './Components/Main/MainWatch'
 import MainNoNeed from './Components/Main/MainNoNeed'
 import MainPrice from './Components/Main/MainPrice'
+import MainMeet from './Components/Main/MainMeet'
 
 function App() {
 
@@ -58,6 +59,7 @@ function App() {
           <MainWatch/>
           <MainNoNeed/>
           <MainPrice/>
+          <MainMeet/>
         </main>
         <footer>
 
