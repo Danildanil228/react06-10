@@ -6,7 +6,7 @@ function Header() {
     <section className='nav-bg'>
       <div className='nav-bar'>
         <div className='nav-logo'>
-          <img src="./swipe-bottom.svg" alt=""/>
+          <a href=""><img src="./swipe-bottom.svg" alt=""/></a>
         </div>
         <div className='nav-links'>
           <a href="#">About</a>
