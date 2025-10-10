@@ -13,7 +13,8 @@ import MainWatch from './Components/Main/MainWatch'
 import MainNoNeed from './Components/Main/MainNoNeed'
 import MainPrice from './Components/Main/MainPrice'
 import MainMeet from './Components/Main/MainMeet'
-
+import MainAsked from './Components/Main/MainAsked'
+import MainPeople from './Components/Main/MainPeople'
 function App() {
 
   const [data, setData] = useState([]);
@@ -52,7 +53,6 @@ function App() {
         <header>
           <Header/>
         </header>
-        
         <main>
           <MainNumbers/>
           <MainGet/>
@@ -60,6 +60,8 @@ function App() {
           <MainNoNeed/>
           <MainPrice/>
           <MainMeet/>
+          <MainAsked/>
+          <MainPeople/>
         </main>
         <footer>
 

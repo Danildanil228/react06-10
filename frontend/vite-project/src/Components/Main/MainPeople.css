@@ -1,0 +1,43 @@
+.people-text{
+    font-size: 70px;
+    width: 400px;
+}
+.main-people{
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1280px;
+    
+}
+.people-logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sec-people{
+    background-color: #FBFBFF;
+    padding: 80px 0 100px 0;
+}
+.main-people-swiper{
+    padding: 50px 110px;
+}
+.swipe-mess{
+
+    gap: 20px;
+}
+.img-mes{
+    display: grid;
+}
+.slide-people{
+    display: flex;
+    align-items: center;
+}
+.people-content{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 1280px;
+}
+.people-lorem{
+    font-size: 30px;
+    width: 800px;
+}
