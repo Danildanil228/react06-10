@@ -1,11 +1,30 @@
-import './MainPeople.css'
-import React, { useRef, useState } from 'react';
+import React from "react";
+import './MainPeople.css';
 import { Swiper, SwiperSlide } from 'swiper/react';
-
-import 'swiper/css/navigation';
 import { Navigation } from 'swiper/modules';
+import { useState, useEffect, useRef } from 'react'
+import 'swiper/css';
+import 'swiper/css/navigation';
+import axios from "axios";
 
 function MainPeople(){
+    const [teamData, setTeamData] = useState([]);
+    const navigationPrevRef = useRef(null);
+    const navigationNextRef = useRef(null);
+
+    const fetchComplaint = async () => {
+        try {
+            const response = await axios.get("http://localhost:3000/complaint");
+            setTeamData(response.data);
+        } catch (error) {
+            console.error("Error fetching team data", error);
+        }
+    };
+
+    useEffect(() => {
+        fetchComplaint();
+    }, []);
+
     return(
         <section className='sec-people'>
             <div className='main-people'>
@@ -15,39 +34,57 @@ function MainPeople(){
                     </div>
                     <div className='main-watch-line'></div>
                 </div>
-                <div className='main-people-swiper'>
-                    <Swiper navigation={true} modules={[Navigation]} className="swiper-people">
-                        <SwiperSlide>
-                            <div className='slide-people'>
-                                <div className='img-mes'>
-                                    <div className='swipe-mess'>
-                                        <img src="/martin.png" alt="" />
+                
+                <div className="swiper-container">
+                    <Swiper 
+                        slidesPerView={1} 
+                        navigation={{
+                            prevEl: navigationPrevRef.current,
+                            nextEl: navigationNextRef.current,
+                        }}
+                        onBeforeInit={(swiper) => {
+                            swiper.params.navigation.prevEl = navigationPrevRef.current;
+                            swiper.params.navigation.nextEl = navigationNextRef.current;
+                        }}
+                        modules={[Navigation]} 
+                        className="swiper-people"
+                    >
+                        {teamData.map((complaint) => (
+                            <SwiperSlide key={complaint.id}>
+                                <div className='main-people-swiper'>
+                                    <div className='main-people-content'>
                                         <div>
-                                            <a href=""><img src="./instagram.svg" alt="" /></a>
-                                            <a href=""><img src="./facebook.svg" alt="" /></a>
-                                            <a href=""><img src="./twitter.svg" alt="" /></a>
+                                            <div><img src={`/${complaint.photo}`} alt="" /></div>
+                                            <div className='people-mes'>
+                                                <img src="./instagram.svg" alt="" />
+                                                <img src="./facebook.svg" alt="" />
+                                                <img src="./twitter.svg" alt="" />
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div className='people-name'>
+                                                <div>
+                                                    <div className='name'>{complaint.name}</div>
+                                                    <div className='prof'>{complaint.prof}</div>
+                                                </div>
+                                                <div><img src="./starts.png" alt="" /></div>
+                                            </div>
+                                            <div className='people-lorem'>{complaint.text}</div>
                                         </div>
                                     </div>
                                 </div>
-                                <div className='img-mes'>
-                                    <div className='people-content'>
-                                        <div>
-                                            <div>name</div>
-                                            <div>CEO at Flatty</div>
-                                        </div>
-                                        <div>
-                                            <img src="./starts.png" alt="" />
-                                        </div>
-                                    </div>
-                                    <div className='people-lorem'>
-                                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut fringilla interdum aliquet. Nulla viverra quam sit amet lacus accumsan, ac interdum nibh eleifend.
-                                    </div>
-                                </div>
-                            </div>
-                        </SwiperSlide>
-                        
-                        
+                            </SwiperSlide>
+                        ))}
                     </Swiper>
+                    <div className="custom-navigation">
+                        <button ref={navigationPrevRef} className="custom-prev">
+                            ‹
+                        </button>
+                        <button ref={navigationNextRef} className="custom-next">
+                            ›
+                        </button>
+                    </div>
+                    
                 </div>
             </div>
         </section>
