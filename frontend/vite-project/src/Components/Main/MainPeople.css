@@ -1,24 +1,24 @@
 .people-text{
     font-size: 70px;
     width: 400px;
+    z-index: 1;
 }
 .main-people{
     justify-content: space-between;
     margin: 0 auto;
     max-width: 1280px;
-    
+    position: relative;
 }
-.swiper-container{
-    margin-top: 50px;
-}
+
 .people-logo{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    margin-bottom: 60px;
 }
 .sec-people{
     background-color: #FBFBFF;
-    padding: 80px 0 100px 0;
+    padding: 80px 20px 100px 20px;
 }
 .main-people-swiper{
     padding: 50px 110px;
@@ -27,13 +27,34 @@
     border: 2px solid #FBFBFF;
     box-shadow: 0 4px 20px rgba(193, 193, 193, 0.3);
     position: relative;
-    border: 2px solid #FBFBFF;
 }
+
+.bg-triangle {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.bg-triangle.left {
+    left: -250px;
+    top: 31%;
+    width: 688px;
+}
+
+.bg-triangle.right {
+    right: 10%;
+    width: 217px;
+    top: 80%;
+}
+
 .main-people-content{
     display: flex;
     align-items: center;
     gap: 50px;
     text-align: justify;
+    position: relative;
+    z-index: 1;
 }
 .people-name{
     display: flex;
@@ -57,8 +78,10 @@
     font-size: 28px;
     padding-top: 67px;
 }
+
 .swiper-container {
     position: relative;
+    z-index: 1;
 }
 
 .custom-navigation {
@@ -73,9 +96,9 @@
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    border: 2px solid  rgb(69, 69, 69);
+    border: 2px solid #404042;
     background: white;
-    color:  rgb(69, 69, 69);
+    color: #404042;
     font-size: 24px;
     cursor: pointer;
     display: flex;
@@ -86,11 +109,10 @@
 
 .custom-prev:hover,
 .custom-next:hover {
-    background: rgb(69, 69, 69);
+    background: #404042;
     color: white;
 }
 
-/* Скрываем стандартные кнопки Swiper */
 .swiper-people .swiper-button-next,
 .swiper-people .swiper-button-prev {
     display: none;

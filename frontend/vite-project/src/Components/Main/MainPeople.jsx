@@ -28,6 +28,10 @@ function MainPeople(){
     return(
         <section className='sec-people'>
             <div className='main-people'>
+                {/* Фоновые изображения внутри контейнера с фиксированной шириной */}
+                <img src="./press.png" alt="" className="bg-triangle left" />
+                <img src="./press2.png" alt="" className="bg-triangle right" />
+                
                 <div className='people-logo'>
                     <div className='people-text'>
                         People talk about us
@@ -76,6 +80,7 @@ function MainPeople(){
                             </SwiperSlide>
                         ))}
                     </Swiper>
+                    
                     <div className="custom-navigation">
                         <button ref={navigationPrevRef} className="custom-prev">
                             ‹
@@ -84,7 +89,6 @@ function MainPeople(){
                             ›
                         </button>
                     </div>
-                    
                 </div>
             </div>
         </section>

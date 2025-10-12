@@ -1,0 +1,28 @@
+.pressimg{
+    width: 418px;
+    height: 314px;
+}
+.inpress-table{
+    border-right: 2px solid rgba(231, 229, 255, 1);
+   width: 480px;
+}
+.main-inpress{
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 1280px;
+}
+.main-inpress-logo{
+    display: flex;
+    align-items: center;
+}
+.press-text{
+    font-size: 35px;
+    width: 380px;
+}
+.logo-text{
+    font-size: 70px;
+}
+.press-view{
+    padding: 3px 25px;
+    background-color: rgba(231, 229, 255, 1);
+}

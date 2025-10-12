@@ -15,6 +15,8 @@ import MainPrice from './Components/Main/MainPrice'
 import MainMeet from './Components/Main/MainMeet'
 import MainAsked from './Components/Main/MainAsked'
 import MainPeople from './Components/Main/MainPeople'
+import MainPress from './Components/Main/MainPress'
+
 function App() {
 
   const [data, setData] = useState([]);
@@ -62,6 +64,7 @@ function App() {
           <MainMeet/>
           <MainAsked/>
           <MainPeople/>
+          <MainPress/>
         </main>
         <footer>
 

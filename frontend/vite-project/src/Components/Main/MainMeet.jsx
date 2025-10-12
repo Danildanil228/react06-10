@@ -44,9 +44,9 @@ function MainMeet(){
                         slidesPerView={4}
                         grid={{
                             rows: 2,
-                            fill: 'row'  // Добавь эту строку
+                            fill: 'row' 
                         }}
-                        spaceBetween={20}  // Уменьши расстояние
+                        spaceBetween={20} 
                         navigation={true}
                         pagination={{ clickable: true }}
                         modules={[Grid, Pagination, Navigation]}
